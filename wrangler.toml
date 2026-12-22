@@ -8,3 +8,7 @@ directory = "./public"
 binding = "ASSETS"
 not_found_handling = "single-page-application"
 run_worker_first = ["/api/*", "/sub/*"]
+
+[[kv_namespaces]]
+binding = "SUB_STORE"
+id = "0a43db89aa0a4a8b83c9207b113f6fef"
